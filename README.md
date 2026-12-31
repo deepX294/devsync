@@ -157,6 +157,7 @@ The tests use the `devsync_test` database, because the protection against duplic
 - One repository at a time, and issues only: no pull requests, comments or labels.
 - Every account can see and do everything. There are no roles.
 - A sync reads all issues every time and supports up to 5,000 entries, including pull requests.
+- Without a token, GitHub's issue list can lag behind. In one test a change took about 8 seconds to appear, and with a login it appeared at once. A sync that starts too early misses such a change, and the next one picks it up.
 - Issues deleted on GitHub are hidden, not erased from the database.
 - Webhook deliveries and sync runs are kept forever.
 - If an unexpected database error occurs, Laravel's own log can contain an issue title as part of the failed query.
