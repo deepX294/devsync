@@ -26,10 +26,10 @@
         <env name="DB_CONNECTION" value="mysql"/>
         <env name="DB_DATABASE" value="devsync_test"/>
         <env name="DB_URL" value=""/>
-        <env name="GITHUB_API_URL" value="https://api.github.com"/>
-        <env name="GITHUB_REPOSITORY" value="octo-dev/sandbox"/>
-        <env name="GITHUB_TOKEN" value="fake-token-for-tests"/>
-        <env name="GITHUB_WEBHOOK_SECRET" value="fake-secret-for-tests"/>
+        <env name="DEVSYNC_GITHUB_API_URL" value="https://api.github.com"/>
+        <env name="DEVSYNC_GITHUB_REPOSITORY" value="octo-dev/sandbox"/>
+        <env name="DEVSYNC_GITHUB_TOKEN" value="fake-token-for-tests"/>
+        <env name="DEVSYNC_GITHUB_WEBHOOK_SECRET" value="fake-secret-for-tests"/>
         <env name="LOG_CHANNEL" value="null"/>
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>

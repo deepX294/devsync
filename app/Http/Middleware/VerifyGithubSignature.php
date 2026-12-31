@@ -15,7 +15,7 @@ class VerifyGithubSignature
 
         // Without a secret anyone could compute a "valid" signature.
         if (! is_string($secret) || $secret === '') {
-            Log::error('Webhook rejected: GITHUB_WEBHOOK_SECRET is not set.');
+            Log::error('Webhook rejected: DEVSYNC_GITHUB_WEBHOOK_SECRET is not set.');
 
             return response()->json(['message' => 'Webhooks are not configured.'], 503);
         }

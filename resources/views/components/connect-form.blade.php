@@ -9,5 +9,5 @@
         </button>
     </form>
 @else
-    <p class="mt-3">Set <code class="text-ink">GITHUB_REPOSITORY</code> in your <code class="text-ink">.env</code> file, then reload this page.</p>
+    <p class="mt-3">Set <code class="text-ink">DEVSYNC_GITHUB_REPOSITORY</code> in your <code class="text-ink">.env</code> file, then reload this page.</p>
 @endif

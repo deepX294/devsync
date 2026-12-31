@@ -91,9 +91,9 @@ Open <http://localhost:8000>. To look around without GitHub, run `php artisan db
 
 | Variable | Purpose |
 | --- | --- |
-| `GITHUB_REPOSITORY` | The repository to track, as `owner/name`. Use one you own. |
-| `GITHUB_TOKEN` | Fine-grained token for that repository only, with **Issues: Read-only**. Optional for public repositories. |
-| `GITHUB_WEBHOOK_SECRET` | A long random string, for example from `php -r "echo bin2hex(random_bytes(32));"` |
+| `DEVSYNC_GITHUB_REPOSITORY` | The repository to track, as `owner/name`. Use one you own. |
+| `DEVSYNC_GITHUB_TOKEN` | Fine-grained token for that repository only, with **Issues: Read-only**. Optional for public repositories. |
+| `DEVSYNC_GITHUB_WEBHOOK_SECRET` | A long random string, for example from `php -r "echo bin2hex(random_bytes(32));"` |
 
 Set them in `.env`, then press **Connect** on the dashboard.
 
@@ -105,7 +105,7 @@ In the repository on GitHub, open **Settings → Webhooks → Add webhook**:
 
 - **Payload URL:** `https://<tunnel-address>/webhooks/github`
 - **Content type:** `application/json`
-- **Secret:** the value of `GITHUB_WEBHOOK_SECRET`
+- **Secret:** the value of `DEVSYNC_GITHUB_WEBHOOK_SECRET`
 - **Events:** only **Issues**
 
 GitHub sends a `ping` first. It appears as "Ignored" on the Activity page if the repository is already connected.

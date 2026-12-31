@@ -37,10 +37,10 @@ return [
 
     'github' => [
         // Overridden only for local end-to-end checks against a stub server.
-        'api_url' => env('GITHUB_API_URL', 'https://api.github.com'),
-        'token' => env('GITHUB_TOKEN'),
-        'repository' => env('GITHUB_REPOSITORY'),
-        'webhook_secret' => env('GITHUB_WEBHOOK_SECRET'),
+        'api_url' => env('DEVSYNC_GITHUB_API_URL', 'https://api.github.com'),
+        'token' => env('DEVSYNC_GITHUB_TOKEN'),
+        'repository' => env('DEVSYNC_GITHUB_REPOSITORY'),
+        'webhook_secret' => env('DEVSYNC_GITHUB_WEBHOOK_SECRET'),
     ],
 
 ];

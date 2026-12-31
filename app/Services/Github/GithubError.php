@@ -30,11 +30,11 @@ enum GithubError
     public function message(): string
     {
         return match ($this) {
-            self::NotConfigured => 'Set GITHUB_REPOSITORY to owner/name in the .env file.',
+            self::NotConfigured => 'Set DEVSYNC_GITHUB_REPOSITORY to owner/name in the .env file.',
             self::Unauthorized => 'GitHub rejected the token (401). It may be wrong or expired.',
             self::Forbidden => 'The token is not allowed to read this repository (403).',
             self::NotFound => 'Repository not found, or the token cannot see it (404).',
-            self::Moved => 'The repository was renamed or moved. Update GITHUB_REPOSITORY and connect again.',
+            self::Moved => 'The repository was renamed or moved. Update DEVSYNC_GITHUB_REPOSITORY and connect again.',
             self::RateLimited => 'GitHub API rate limit reached.',
             self::Unreachable => 'GitHub did not respond in time.',
             self::ServerError => 'GitHub had a server error.',
